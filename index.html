@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <h1>Student Grade Calculator</h1>
+
+
+     <div class="container">
+    <label for="name">Student Name:</label>
+    <input type="text" id="studentName" min="0" max="100"  placeholder="Enter student name">
+
+    <label for="assignment1">Assignment 1 Score:</label>
+    <input type="number" id="assignment1" min="0" max="100"  placeholder="Enter score">
+
+    <label for="assignment2">Assignment 2 Score:</label>
+    <input type="number" id="assignment2"  min="0" max="100" placeholder="Enter score">
+
+    <label for="finalExam">Final Exam Score:</label>
+    <input type="number" id="finalExam"  min="0" max="100" placeholder="Enter score">
+    <br>
+    <button onclick="calculateGrade()">Calculate Grade</button>
+
+    <div class="result" id="output"></div>
+
+    <div>
+        <h5>N.B. : Passed Score 70 Above</h5>
+        <h5>N.B. : Failed Score 69 Below</h5>
+        <h5>N.B. : Excellent Performance 90 Above</h5>
+    </div>
+
+  </div>
+
+ 
+ 
+
+    <script src="./script.js"></script>
+</body>
+</html>
